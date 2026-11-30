@@ -1,0 +1,27 @@
+name: Bug or connection problem
+description: Something isn't working when you call Athenrai.
+title: "[Bug] <short description>"
+labels: ["bug"]
+body:
+  - type: input
+    id: client
+    attributes:
+      label: MCP client and version
+      placeholder: Claude Code 2.x, Cursor 1.x, custom agent…
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or endpoint called
+      placeholder: get_merchant_offers / GET /v1/offers
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: What happened
+      description: The request you sent and the error or response you got. Remove any private data.
+      render: text
+    validations:
+      required: true

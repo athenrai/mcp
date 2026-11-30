@@ -1,0 +1,22 @@
+name: Store request
+description: Ask for a store to be covered.
+title: "[Store] <store domain>"
+labels: ["coverage"]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Store domain
+      placeholder: example.com
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Running shoes, skincare, home goods…
+  - type: textarea
+    id: use
+    attributes:
+      label: What is your agent trying to buy there?
+      description: This helps us decide which stores to add first.

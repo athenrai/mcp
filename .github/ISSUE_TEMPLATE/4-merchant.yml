@@ -1,0 +1,30 @@
+name: "Merchant: correct or remove my store"
+description: For store owners. Correct how your offers appear, or ask for removal.
+title: "[Merchant] <store domain>"
+labels: ["merchant"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can also publish your own offers at `/.well-known/offers.txt`; Athenrai labels those `publisher` and gives them priority over crawled offers.
+  - type: input
+    id: domain
+    attributes:
+      label: Store domain
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Correct an offer
+        - Remove my store from the index
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a removal, email hello@athenrai.com from an address at your store's domain so we can confirm it quickly.

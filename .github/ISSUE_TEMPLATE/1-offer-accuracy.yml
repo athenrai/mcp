@@ -1,0 +1,39 @@
+name: Wrong or expired offer
+description: An offer Athenrai returned didn't work, or didn't match the store's terms.
+title: "[Offer] <store domain>: <what happened>"
+labels: ["offer-accuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks. Every report like this improves accuracy for everyone using Athenrai.
+  - type: input
+    id: domain
+    attributes:
+      label: Store domain
+      placeholder: target.com
+    validations:
+      required: true
+  - type: input
+    id: offer_id
+    attributes:
+      label: Offer ID
+      description: The offer_id from the response, if you have it.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened at checkout?
+      options:
+        - Code was rejected
+        - Discount didn't apply
+        - Offer wasn't on the store's site
+        - Terms were different (minimum spend, exclusions, dates)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you expected, what you saw, and roughly when (date and time zone).
+    validations:
+      required: true
