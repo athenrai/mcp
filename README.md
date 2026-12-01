@@ -101,3 +101,10 @@ Anything private: hello@athenrai.com.
 Documentation and examples in this repository are MIT licensed. The hosted service and its data are not covered by this license.
 
 Athenrai is not affiliated with or endorsed by the retailers and brands it covers.
+
+
+## Evidence history and input errors
+
+`get_offer_evidence` returns the latest 3 observations by default. Set the optional `observation_limit` to an integer from 1 to 50 to request more. The response includes `observations_total`, `observations_returned` and `has_more_observations`; the captured quote, source and conditions are preserved. The HTTPS equivalent is `/v1/evidence?domain=target.com&offer_id=...&snapshot_id=...&observation_limit=10`.
+
+Use the `snapshot_id` and `offer_id` from the same offer lookup. If a snapshot has expired, repeat the lookup and use its new IDs. Unknown stores return `lookup_status: unsupported`; call `list_covered_stores` for supported domains. Malformed URLs and invalid arguments return specific error messages. All four tools are read-only and non-destructive.
