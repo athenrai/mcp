@@ -1,4 +1,5 @@
 # Athenrai MCP
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/athenrai/mcp)
 
 Retailer offers that work for AI shopping agents.
 
